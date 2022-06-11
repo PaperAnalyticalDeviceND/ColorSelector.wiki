@@ -2,7 +2,7 @@ Welcome to the ColorSelector wiki!
 
 ## Experiments
 ### Experiments 06/11/2022
-| Experiment        | Description           | Double Blind accuracy  | ECE | FHI2022 |
+| Experiment        | Description           | Double Blind accuracy  | ECE | FHI2022 accuracy |
 | ------------- |:-------------:| -----:| -----:| -----:|
 | fhi360_small_1_21     | 227x227 Images | 64.2% |  | 53.5% |
 | fhi360_large_1_21, balance_3s_en_dEdx_big5     | 454x454 Images EV * .25 + dE_dx | 66.4% | 17% | |
