@@ -13,6 +13,28 @@ Welcome to the ColorSelector wiki!
 | fhi360_large_1_21, balance_3s_en_dEdx_big5e     | Above + Augment, noise 40SD, shift 10, zoom[.96,1.04]   | 73.8% | 10.5% | 76.4% |
 | fhi360_large_1_21, balance_3s_en_dEdx_big5f     | Above + Augment, noise 40SD, shift 10, zoom[.96,1.04], bright[.8,1.2]  | 75.0% | 8.4% | 76.8% |
 
+### ```big5f``` results
+0. Albendazole : Sulfamethoxazole 0.419 , Albendazole 0.322
+1. Amoxicillin : Amoxicillin 0.771 , Epinephrine 0.14
+2. Ampicillin : Ampicillin 0.689 , Epinephrine 0.258
+3. Azithromycin : Azithromycin 0.776 , Promethazine Hydrochloride 0.089
+4. Benzyl Penicillin : Benzyl Penicillin 0.854 , Pyrazinamide 0.048
+5. Ceftriaxone : Ceftriaxone 0.948 , Benzyl Penicillin 0.034
+6. Chloroquine : Chloroquine 0.589 , Hydroxychloroquine 0.232
+7. Ciprofloxacin : Ciprofloxacin 0.983 , Distractors 0.016
+8. Doxycycline : Doxycycline 0.6 , Tetracycline 0.353
+9. Epinephrine : Epinephrine 0.953 , Promethazine Hydrochloride 0.031
+10. Ethambutol : Ethambutol 0.846 , Hydroxychloroquine 0.153
+11. Ferrous Sulfate : Ferrous Sulfate 0.983 , Albendazole 0.016
+12. Hydroxychloroquine : Hydroxychloroquine 0.583 , Promethazine Hydrochloride 0.178
+13. Isoniazid : Isoniazid 0.604 , Doxycycline 0.125
+14. Promethazine Hydrochloride : Promethazine Hydrochloride 0.807 , Hydroxychloroquine 0.07
+15. Pyrazinamide : Benzyl Penicillin 0.315 , Ceftriaxone 0.21
+16. Rifampicin : Rifampicin 1.0 , Distractors 0.0
+17. RIPE : RIPE 1.0 , Distractors 0.0
+18. Sulfamethoxazole : Sulfamethoxazole 0.654 , Albendazole 0.218
+19. Tetracycline : Tetracycline 0.95 , Chloroquine 0.033
+
 ### Augmentation Code
 ```python:
 # optional image augmentation
