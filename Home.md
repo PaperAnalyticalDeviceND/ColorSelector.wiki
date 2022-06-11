@@ -11,7 +11,7 @@ Welcome to the ColorSelector wiki!
 | fhi360_large_1_21, balance_3s_en_dEdx_big5c     | Above + Augment, noise 15SD | 72.6% | 12.2% | 76.5% |
 | fhi360_large_1_21, balance_3s_en_dEdx_big5d     | Above + Augment, noise 20SD, shift 5, zoom[.98,1.02]  | 74.0% | 7.8% | 75.8% |
 | fhi360_large_1_21, balance_3s_en_dEdx_big5e     | Above + Augment, noise 40SD, shift 10, zoom[.96,1.04]   | 73.8% | 10.5% | 76.4% |
-| fhi360_large_1_21, balance_3s_en_dEdx_big5f     | Above + Augment, noise 40SD, shift 10, zoom[.96,1.04], bright[.8,1.2]  | 75.0% | 8.4% | |
+| fhi360_large_1_21, balance_3s_en_dEdx_big5f     | Above + Augment, noise 40SD, shift 10, zoom[.96,1.04], bright[.8,1.2]  | 75.0% | 8.4% | 76.7% |
 
 ### Augmentation Code
 ```python:
