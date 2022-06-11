@@ -14,7 +14,7 @@ Welcome to the ColorSelector wiki!
 | fhi360_large_1_21, balance_3s_en_dEdx_big5f     | Above + Augment, noise 40SD, shift 10, zoom[.96,1.04], bright[.8,1.2]  | 75.0% | 8.4% | |
 
 ### Augmentation Code
-```
+```python:
 # optional image augmentation
 from keras.preprocessing.image import ImageDataGenerator
 
