@@ -38,3 +38,23 @@ it = datagen.flow(train_images, train_labels)
 val_iterator = datagen.flow(test_images, test_labels)
 ```
 
+### Original experiments
+1. Total 0.3897605284888522 1211 (balance 2)
+2. Total 0.5821635012386458 1211 (balance 3)
+3. Total 0.5161023947151114 1211 (balance 3b)
+4. Total 0.6061106523534269 1211 (balance 3s), sigmoid
+5. Total 0.48967795210569776 1211 (balance 3s_en), sigmoid, energy
+6. Total 0.5854665565648225 1211 (balance 3s_en), sigmoid, energy 100 epoch
+7. Total 0.5986787778695293 1211 (balance 3s_en), sigmoid, energy 150 epoch
+8. Total 0.6193228736581338 1211 (balance 3s_en), sigmoid, energy 200 epoch
+9. Total 0.6416184971098265 1211  (balance 3s_en), sigmoid, energy 250 epoch
+10. Total 0.6498761354252683 1211  (balance 3s_en), sigmoid, energy 350 epoch
+11. Total 0.6473988439306358 1211  (balance 3s_en), sigmoid, energy 450 epoch
+12. Total 0.7485493230174082 1034 (balance 3s_en2), sigmoid, energy 350 epoch, no 0, 6, 15
+13. Total 0.6515912897822446 1194 (balance_3s_en_big1), sigmoid, energy 50 epoch, big images
+14. Total 0.6976549413735343 1194 (balance_3s_en_big1), sigmoid, energy 250 epoch, big images
+15. Total 0.7269681742043551 1194 (balance_3s_en_big1), sigmoid, energy 450 epoch, big images
+16. Total 0.8089668615984406 1026 (balance_3s_en_big2), sigmoid, energy 250 epoch, big images, no 8, 13, 18
+17. Total 0.8138401559454191 1026  (balance_3s_en_big2), sigmoid, energy 550 epoch (last 100 at 0.025 energy constraint), big images, no 8, 13, 18
+18. Total 0.8421052631578947 1026 (balance_3s_en_dEdx_big2), sigmoid, energy 250 epoch (loss 2e-5), big images, no 8, 13, 18
+
