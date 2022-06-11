@@ -13,7 +13,7 @@ Welcome to the ColorSelector wiki!
 | fhi360_large_1_21, balance_3s_en_dEdx_big5e     | Above + Augment, noise 40SD, shift 10, zoom[.96,1.04]   | 73.8% | 10.5% | 76.4% |
 | fhi360_large_1_21, balance_3s_en_dEdx_big5f     | Above + Augment, noise 40SD, shift 10, zoom[.96,1.04], bright[.8,1.2]  | 75.0% | 8.4% | 76.8% |
 
-### ```big5f``` results
+### Experiment ```big5f``` per-drug results
 0. Albendazole : Sulfamethoxazole 0.419 , Albendazole 0.322
 1. Amoxicillin : Amoxicillin 0.771 , Epinephrine 0.14
 2. Ampicillin : Ampicillin 0.689 , Epinephrine 0.258
