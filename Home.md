@@ -35,5 +35,6 @@ datagen = ImageDataGenerator(preprocessing_function=add_noise, width_shift_range
 it = datagen.flow(train_images, train_labels)
 
 # get batch iterator for validation
-val_iterator = datagen.flow(test_images, test_labels)```
+val_iterator = datagen.flow(test_images, test_labels)
+```
 
