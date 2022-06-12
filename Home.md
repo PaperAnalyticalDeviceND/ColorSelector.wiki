@@ -13,6 +13,8 @@ Welcome to the ColorSelector wiki!
 | fhi360_large_1_21, balance_3s_en_dEdx_big5e     | Above + Augment, noise 40SD, shift 10, zoom[.96,1.04]   | 73.8% | 10.5% | 76.4% |
 | fhi360_large_1_21, balance_3s_en_dEdx_big5f     | Above + Augment, noise 40SD, shift 10, zoom[.96,1.04], bright[.8,1.2]  | 75.0% | 8.4% | 76.8% |
 | fhi360_large_1_21, balance_3s_en_dEdx_big5f     | Above + Augment, noise 40SD, shift 10, zoom[.96,1.04], bright[.8,1.2], bicubic FHI2022 analysis  | 75.0% | 8.4% | 76.8% |
+| fhi360_large_1_21, balance_3s_en_dEdx_big6a     | Above + Augment, noise 40SD, shift 10, zoom[.96,1.04], bright[.8,1.2], bicubic train/FHI2022 analysis  | 73.5% | 7.3% | 76.6% |
+| fhi360_large_1_21, balance_3s_en_dEdx_big7a     | 227x227 Images EV + dE_dx + 50e + Augment, noise 40SD, shift 10, zoom[.96,1.04], bright[.8,1.2], bicubic train/FHI2022 analysis  | 58.7% | 21.0% | 62.3% |
 
 ### Experiment ```big5f``` per-drug results
 0. Albendazole : Sulfamethoxazole 0.419 , Albendazole 0.322
