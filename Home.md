@@ -18,6 +18,7 @@ Welcome to the ColorSelector wiki!
 | fhi360_large_1_21, balance_3s_en_dEdx_big8a     | Above + ResNet50  | 71.5% | 7.5% | 62.4% |
 | fhi360_large_1_21, balance_3s_en_dEdx_big8b     | Above + ResNet50 + noise 50SD + bright[.6,1.4]  | 74.1% | 7.3% | 68.56(67.6D)% |
 | fhi360_large_1_21, balance_3s_en_dEdx_big9a     | ResNet50 + 454x454 Images + EV + dE_dx + 50e + Augment, noise 40SD, shift 10, zoom[.96,1.04], bright[.8,1.2], bicubic  | 76.8% | 3.4% | 73.8(71.5noD,70.0D)% |
+| fhi360_large_1_21, balance_3s_en_dEdx_big8c     | 227x227 Images, EBM + 50e + Augment, noise 50SD, shift 10, zoom[.96,1.04], bright[.6,1.4], bicubic  | 61.6% | 19.2% | 64.2% |
 
 ### Experiment ```big5f``` per-drug results
 0. Albendazole : Sulfamethoxazole 0.419 , Albendazole 0.322
