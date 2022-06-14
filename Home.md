@@ -22,6 +22,7 @@ Welcome to the ColorSelector wiki!
 | fhi360_large_1_21, balance_3s_en_dEdx_big8b2     | Above + ResNet50 + noise 60SD + bright[.5,1.5]  | 65.9% | 12.5% | 64.8(63.8D)% |
 
 Notes: 
+1. Original double blind set had no distractors so reporting fhi2022 as two vales with and without distractors.
 1. Original results for FHI2022 were better with ```big5f``` reaching 76.8%, however a bug meant we were not testing drugs with spaces in their name.
 2. Image augmentation seems to help in classifying the original double blind set but not the fhi2022 set.
 3. ResNet50 seems to help for the 227x227 images but not 454x454
