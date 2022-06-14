@@ -8,12 +8,12 @@ Welcome to the ColorSelector wiki!
 | fhi360_large_1_21, balance_3s_en_dEdx_big5     | 454x454 Images EV * .25 + dE_dx | 66.4% | 17.0% | 72.3(70.6D)% |
 | fhi360_large_1_21, balance_3s_en_dEdx_big5b     | 454x454 Images EV * 1 + dE_dx @23 epochs | 70.6% | 5.9% | |
 | fhi360_large_1_21, balance_3s_en_dEdx_big5b     | 454x454 Images EV * 1 + dE_dx @150 epochs | 69.7% | 10.4% | 74.4(72.8D)% |
-| fhi360_large_1_21, balance_3s_en_dEdx_big5c     | Above + Augment, noise 15SD | 72.6% | 12.2% | 76.5% |
-| fhi360_large_1_21, balance_3s_en_dEdx_big5d     | Above + Augment, noise 20SD, shift 5, zoom[.98,1.02]  | 74.0% | 7.8% | 75.8% |
-| fhi360_large_1_21, balance_3s_en_dEdx_big5e     | Above + Augment, noise 40SD, shift 10, zoom[.96,1.04]   | 73.8% | 10.5% | 76.4% |
-| *fhi360_large_1_21, balance_3s_en_dEdx_big5f     | Above + Augment, noise 40SD, shift 10, zoom[.96,1.04], bright[.8,1.2]  | 75.0% | 8.4% | 76.8(74.0)% |
-| fhi360_large_1_21, balance_3s_en_dEdx_big5f     | Above + Augment, noise 40SD, shift 10, zoom[.96,1.04], bright[.8,1.2], bicubic FHI2022 analysis  | 75.0% | 8.4% | 76.8% |
-| fhi360_large_1_21, balance_3s_en_dEdx_big6a     | Above + Augment, noise 40SD, shift 10, zoom[.96,1.04], bright[.8,1.2], bicubic train/FHI2022 analysis  | 73.5% | 7.3% | 76.6% |
+| fhi360_large_1_21, balance_3s_en_dEdx_big5c     | Above + Augment, noise 15SD | 72.6% | 12.2% | 73.3(71.8D)% |
+| fhi360_large_1_21, balance_3s_en_dEdx_big5d     | Above + Augment, noise 20SD, shift 5, zoom[.98,1.02]  | 74.0% | 7.8% | 72.7(71.5D)% |
+| fhi360_large_1_21, balance_3s_en_dEdx_big5e     | Above + Augment, noise 40SD, shift 10, zoom[.96,1.04]   | 73.8% | 10.5% | 73.4(72.3)% |
+| *fhi360_large_1_21, balance_3s_en_dEdx_big5f     | Above + Augment, noise 40SD, shift 10, zoom[.96,1.04], bright[.8,1.2]  | 75.0% | 8.4% | 73.8(72.6D)% |
+| fhi360_large_1_21, balance_3s_en_dEdx_big5f     | Above + Augment, noise 40SD, shift 10, zoom[.96,1.04], bright[.8,1.2], bicubic FHI2022 analysis  | 75.0% | 8.4% | 73.8(72.6D)% |
+| fhi360_large_1_21, balance_3s_en_dEdx_big6a     | Above + Augment, noise 40SD, shift 10, zoom[.96,1.04], bright[.8,1.2], bicubic train/FHI2022 analysis  | 73.5% | 7.3% | 74.0(72.7D)% |
 | fhi360_large_1_21, balance_3s_en_dEdx_big7a     | 227x227 Images EV + dE_dx + 50e + Augment, noise 40SD, shift 10, zoom[.96,1.04], bright[.8,1.2], bicubic train/FHI2022 analysis  | 58.7% | 21.0% | 62.3% |
 | fhi360_large_1_21, balance_3s_en_dEdx_big8a     | Above + ResNet50  | 71.5% | 7.5% | 62.4% |
 | fhi360_large_1_21, balance_3s_en_dEdx_big8b     | Above + ResNet50 + noise 50SD + bright[.6,1.4]  | 74.1% | 7.3% | 68.56(67.6D)% |
