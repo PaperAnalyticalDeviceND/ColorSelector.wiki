@@ -24,6 +24,7 @@ Welcome to the ColorSelector wiki!
 Notes: 
 1. Original results for FHI2022 were better with ```big5f``` reaching 76.8%, however a bug meant we were not testing drugs with spaces in their name.
 2. Image augmentation seems to help in classifying the original double blind set but not the fhi2022 set.
+3. ResNet50 seems to help for the 227x227 images but not 454x454
 
 ### Experiment ```big5f``` per-drug results
 0. Albendazole : Sulfamethoxazole 0.419 , Albendazole 0.322
