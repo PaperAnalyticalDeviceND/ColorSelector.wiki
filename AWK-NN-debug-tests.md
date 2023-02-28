@@ -113,4 +113,43 @@ NN Output
 ## Passing example data for printer/part
 
 Data
+part = Part(
+        description="D11772 RevB",
+        volume_x=13,
+        volume_y=11,
+        volume_z=9,
+        minimum_tolerance= 2.54, # 0.1*25.4, #in
+        material=['PLA','ABS'],
+        finish="Acetone Smoothing",
+        original_manufacture_method="rolled stock",
+        threaded=True,
+        special_surface_finish=False,
+        tight_tolerance_bore=True,
+        preferred_orientation="x-z",
+        overhang=50,
+        overhang_geometry_type="curve",
+        minimum_feature_size=1.016, # 0.04*25.4, #in
+        enclosed_volume=True,
+        orientation_feature="null",
+        support_required=True,
+        is_it_printable=True,
+        proposed_material=['PLA','ABS'],
+        infill=25,
+        infill_geometry="hexagonal",
+        post_processing_required=True,
+        post_processing="Sand off supports",
+        finishing_required=True,
+        finishing="hand polishing",
+        corrosion_resistance_met=True,
+    )
+
+```
+[[0.73333333 0.73333333 1.         0.01574803 0.9        0.
+  1.         1.         0.         0.04333333 0.03666667 0.03
+  1.         1.         0.         0.         1.         1.
+  1.         0.        ]]
+output`
+[9.9993086e-01 9.9999893e-01 1.7534214e-08 9.9989212e-01 7.9844904e-05]
+The part is not printable.
+```
 
