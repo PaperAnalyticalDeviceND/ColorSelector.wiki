@@ -1,3 +1,38 @@
+Constants
+```
+# Synthetic data code
+# defines
+model_outputs = 4
+
+# printer defines, assumes common part locations
+print_data_length = 9 # we need 9 randoms to represent the printer data
+print_3D_loc = 0
+print_3D_length = 3
+print_3D_x_loc = 0
+print_3D_y_loc = 1
+print_3D_z_loc = 2
+print_tolerence_loc = 3
+print_overhang_loc = 4
+print_material_loc = 5
+
+# materials locations
+print_material_Stainless_loc = 5
+print_material_PLA_loc = 6
+print_material_ABS_loc = 7
+print_material_ABS_M30_loc = 8
+
+# part defines
+part_data_length = 11   # we need 11 randoms to represent the part data
+part_orientation_xz_loc = 9
+part_orientation_yz_loc = 10
+
+# materials locations
+part_material_Steel_loc = 5
+part_material_Aluminum_loc = 6
+part_material_PLA_loc = 7
+part_material_ABS_loc = 8
+```
+
 Data
 ```
 def test_eval():
