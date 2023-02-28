@@ -1,3 +1,4 @@
+## Defines for printers and parts
 Constants
 ```
 # Synthetic data code
@@ -32,6 +33,8 @@ part_material_Aluminum_loc = 6
 part_material_PLA_loc = 7
 part_material_ABS_loc = 8
 ```
+
+## Failing example data for printer/part
 
 Data
 ```
@@ -86,7 +89,7 @@ def test_eval():
     )
 ```
 
-Input
+Input to NN after processing
 ```
 //Printer
 [[0.73333333 0.73333333 1. //XYZ
@@ -102,7 +105,7 @@ Input
 0.         0.        ]]
 ```
 
-Output
+NN Output
 ```
 [9.7164166e-01 9.9988902e-01 4.3883970e-06 3.9421229e-05 1.0430402e-10]
 ```
