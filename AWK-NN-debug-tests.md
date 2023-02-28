@@ -113,6 +113,7 @@ NN Output
 ## Passing example data for printer/part
 
 Data
+```
 part = Part(
         description="D11772 RevB",
         volume_x=13,
@@ -142,7 +143,7 @@ part = Part(
         finishing="hand polishing",
         corrosion_resistance_met=True,
     )
-
+```
 ```
 [[0.73333333 0.73333333 1.         0.01574803 0.9        0.
   1.         1.         0.         0.04333333 0.03666667 0.03
